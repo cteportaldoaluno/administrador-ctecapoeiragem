@@ -1,0 +1,135 @@
+# ==============================================
+# DEPENDÊNCIAS
+# ==============================================
+node_modules/
+.pnp
+.pnp.js
+
+# ==============================================
+# NEXT.JS
+# ==============================================
+.next/
+out/
+build/
+dist/
+
+
+.env
+.env*
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+*.jks
+*.ppk
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.pgpass
+.npmrc
+.netrc
+.aws/
+.ssh/
+credentials.json
+service-account*.json
+*-credentials.json
+secrets/
+secrets.*
+*.sqlite
+*.sqlite3
+*.db
+
+# ==============================================
+# SUPABASE E SCRIPTS SQL 
+# ==============================================
+.supabase/
+*.sql
+!supabase/migrations/*.sql
+supabase/.temp/
+
+# ==============================================
+# CLAUDE CODE
+# ==============================================
+.claude/
+.mcp.json
+CLAUDE.local.md
+
+# ==============================================
+# TYPESCRIPT
+# ==============================================
+*.tsbuildinfo
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# ==============================================
+# LOGS
+# ==============================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# ==============================================
+# CACHE E BUILD
+# ==============================================
+.cache/
+.turbo/
+.vercel/
+.vercel
+.eslintcache
+.stylelintcache
+
+# ==============================================
+# SISTEMA OPERACIONAL
+# ==============================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+
+# ==============================================
+# EDITORES E IDEs
+# ==============================================
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# JetBrains (WebStorm, IntelliJ...)
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+
+# ==============================================
+# TESTES
+# ==============================================
+coverage/
+.nyc_output/
